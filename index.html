@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Vietnamese Shorts</title>
+  <meta name="description" content="How Vietnamese Shorts handles desktop app data and Facebook Page connections.">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #182723;
+      background: #fafbf8;
+      line-height: 1.65;
+    }
+    body { margin: 0; }
+    main { max-width: 44rem; margin-inline: auto; padding: 3rem 1.25rem 4rem; }
+    h1, h2 { color: #173f35; line-height: 1.2; }
+    h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 5vw, 3rem); }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    p, li { overflow-wrap: anywhere; }
+    ul, ol { padding-inline-start: 1.5rem; }
+    li + li { margin-top: .5rem; }
+    a { color: #135e4a; text-underline-offset: .18em; }
+    .date { color: #485c56; margin-top: 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Vietnamese Shorts Privacy Policy</h1>
+  <p class="date">Last updated <time datetime="2026-11-27">27 November 2026</time></p>
+  <p>Vietnamese Shorts is a Windows desktop app for editing and dubbing short videos and optionally publishing them to accounts you connect. This policy explains how the app handles your files and account data.</p>
+  <p><a href="#data-deletion">How to remove your data</a></p>
+
+  <h2>Facebook Page connection</h2>
+  <p>The app uses Meta’s APIs to find Pages you can publish to, verify the Pages you choose, and upload, schedule or check videos on the Page you select. It reads eligible Page names, IDs and publishing permissions. It also uses the credentials you provide and the video, caption, title, publish time and settings you choose for each post.</p>
+  <p>The app uses your Facebook user access token only to find your eligible Pages and clears it after that request. It saves the names, IDs and access tokens of Pages you choose to save. It uses Windows Data Protection API (DPAPI) to encrypt saved Page credentials for your Windows user account.</p>
+  <p>When you schedule or release a video, the app sends its file and publishing details to Meta. It keeps posting times, results and upload identifiers on your PC so it can check a post or resume an interrupted upload. The desktop app makes these requests directly to Meta. The app operator does not receive a copy of your Facebook credentials through a separate publishing server.</p>
+
+  <h2>Video processing and other services</h2>
+  <ul>
+    <li><strong>On your PC.</strong> The app stores a working copy of imported media, queue entries, settings, voice files, subtitles, processing results and finished videos. Rendering and voice generation with the configured local VieNeu worker take place on your PC.</li>
+    <li><strong>AssemblyAI and Google Gemini.</strong> If you enable cloud-assisted dubbing, the app sends extracted audio to AssemblyAI for transcription. It sends transcript text, timings and relevant context to Google Gemini for translation and post text.</li>
+    <li><strong>YouTube and TikTok.</strong> If you connect and choose either platform, the app sends the selected video and any required publishing details to that platform. TikTok inbox uploads are completed as public posts by you in TikTok.</li>
+  </ul>
+  <p>These services process the data they receive under their own terms and privacy policies. The desktop app uses Facebook data for the Page connection and publishing features described in this policy.</p>
+
+  <h2>Local storage and retention</h2>
+  <p>The default app data folder is <code>%LOCALAPPDATA%\VietnameseShorts</code>. If you set <code>VIETNAMESE_SHORTS_DATA_DIR</code>, the app uses that folder. Saved connections and cloud-service keys use Windows DPAPI. The queue and working files remain on your PC until you remove them.</p>
+
+  <h2 id="data-deletion">Remove your data</h2>
+  <ol>
+    <li>To remove a Facebook Page connection from this PC, open <strong>Publishing connections</strong> and choose <strong>Forget</strong> beside that Page. To revoke the app’s permissions on Meta’s side, remove the corresponding integration in your Facebook account settings if it is listed.</li>
+    <li>To remove a clip’s local working files, use <strong>Remove</strong> on its queue row. To remove all desktop app data, close the app, save any outputs you want to keep, then delete the app data folder described above. This also clears locally retained legacy connection files, settings, voice profiles and outputs inside that folder.</li>
+    <li>To remove a post or scheduled upload that has already reached Facebook, use Facebook or Meta Business Suite. For media or data held by another service, use that service’s deletion controls.</li>
+  </ol>
+  <p>For help accessing or deleting data, contact the app operator using the details below.</p>
+
+  <h2>Contact</h2>
+  <p>For privacy questions or data deletion requests, contact the Vietnamese Shorts app operator at <strong>[add public support email or Facebook Page contact link]</strong>.</p>
+</main>
+</body>
+</html>
